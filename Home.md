@@ -32,4 +32,23 @@ or
 
 - A bit more complicated, but useful if you're going to be working on `swank-client-js`. Perform the above step to check out in development mode, but once done, go into the `atom-slime/node_modules/` folder, remove the version of `swank-client-js` in there, and symlink to your repository of `swank-client-js` on your computer.
 
+### Adding a new feature to atom-slime
+
+If you'd like to port a new feature to atom-slime that Emacs supports, but isn't in Atom yet, here are some instructions for doing so. For example, suppose you want to add "jump to method definition" (even though that's already implemented!).
+
+First, you'll need to figure out the communication protocol that implements your function. To do so, I recommend installing my fork of slime that adds additional useful print outs:
+https://github.com/sjlevine/slime
+
+You should then run a swank server using the swank located in that fork, via something like
+```
+sbcl --load start-swank.lisp
+```
+
+Then, fire up Emacs, and run the command of interest a few times (ex., jump to a few method definitions). You'll see the terminal window where the swank server is running printing out everything it receives from slime, and sends back. That should hopefully help you device the protocol.
+
+Next, add appropriate functions to `swank-client-js` to implement the functionality. Feel free to take other methods as examples. Then, adding the corresponding functionality to `atom-slim`.
+
+Another useful tip for `swank-client-js`: You may turn on similar debug messages, akin to what swank prints out, by uncommenting out the print outs around line 47 of `swank-client-js/lib/client.js`.
+
+
 Let me know if you have trouble with any of these instructions!
