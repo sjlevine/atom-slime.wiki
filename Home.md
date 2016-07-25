@@ -25,10 +25,11 @@ There are also a few other Atom packages that are important to the development e
 To do development, it'd help if you're familiar with web technologies (especially Javascript, what node.js is [i.e., Javascript outside a browser], Coffeescript (which is a pretty pre-processor that outputs Javascript), and possibly the Atom API.
 
 To start develop with these packages:
-1. Check out the packages for use with development mode, as [detailed here](https://github.com/atom/atom/blob/master/docs/contributing-to-packages.md). You should check out this `atom-slim` repository, as well 
+
+- Check out the packages for use with development mode, as [detailed here](https://github.com/atom/atom/blob/master/docs/contributing-to-packages.md). You should check out this `atom-slim` repository, as well 
 
 or
 
-2. A bit more complicated, but useful if you're going to be working on `swank-client-js`. Perform the above step to check out in development mode, but once done, go into the `atom-slime/node_modules/` folder, remove the version of `swank-client-js` in there, and symlink to your repository of `swank-client-js` on your computer.
+- A bit more complicated, but useful if you're going to be working on `swank-client-js`. Perform the above step to check out in development mode, but once done, go into the `atom-slime/node_modules/` folder, remove the version of `swank-client-js` in there, and symlink to your repository of `swank-client-js` on your computer.
 
 Let me know if you have trouble with any of these instructions!
