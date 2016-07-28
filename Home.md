@@ -46,7 +46,7 @@ sbcl --load start-swank.lisp
 
 Then, fire up Emacs, and run the command of interest a few times (ex., jump to a few method definitions). You'll see the terminal window where the swank server is running printing out everything it receives from slime, and sends back. That should hopefully help you device the protocol.
 
-Next, add appropriate functions to `swank-client-js` to implement the functionality. Feel free to take other methods as examples. Then, adding the corresponding functionality to `atom-slim`.
+Next, add appropriate functions to `swank-client-js` to implement the functionality. Feel free to take other methods as examples. Then, adding the corresponding functionality to `atom-slime`.
 
 Another useful tip for `swank-client-js`: You may turn on similar debug messages, akin to what swank prints out, by uncommenting out the print outs around line 47 of `swank-client-js/lib/client.js`.
 
